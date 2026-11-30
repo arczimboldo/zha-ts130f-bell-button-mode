@@ -1,6 +1,6 @@
 # Push-button (monostable) mode for the QS-Zigbee-ECC02 shutter module in ZHA
 
-Turn on the hidden "bell push-button" mode (Polish: *przyciski dzwonkowe* / *podciągnięcie*) of the **QS-Zigbee-ECC02** roller shutter module (**TS130F**, manufacturer **`_TZ3210_ol1uhvza`**) in Home Assistant's ZHA integration.
+Turn on the hidden "bell push-button" mode of the **QS-Zigbee-ECC02** roller shutter module (**TS130F**, manufacturer **`_TZ3210_ol1uhvza`**) in Home Assistant's ZHA integration.
 
 ## The problem
 
